@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eventra - Premium Event Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Eventra.</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#categories">Categories</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#admin" class="btn btn-primary">Admin Panel</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Premium Event Management</p>
+        <h1>Make Your Event <span>Truly Memorable</span></h1>
+        <p>Create unforgettable experiences with perfect planning, elegant styling, and full-service coordination.</p>
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary">Explore Events</a>
+          <a href="#contact" class="btn btn-outline">Book Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-card reveal">
+          <h2>500+</h2>
+          <p>Events Done</p>
+        </div>
+        <div class="stat-card reveal">
+          <h2>1200+</h2>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat-card reveal">
+          <h2>50+</h2>
+          <p>Team Members</p>
+        </div>
+        <div class="stat-card reveal">
+          <h2>10+</h2>
+          <p>Years Experience</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section container" id="about">
+      <div class="about-grid">
+        <div class="about-images reveal">
+          <div class="image-large">
+            <img src="https://picsum.photos/seed/event1/400/500" alt="Event planning" />
+          </div>
+          <div class="image-small">
+            <img src="https://picsum.photos/seed/event2/250/300" alt="Event style" />
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="eyebrow">About Eventra</p>
+          <h2>We craft experiences that guests remember forever</h2>
+          <p>With a dedicated team and attention to every detail, Eventra elevates weddings, corporate galas, conferences, and celebrations with curated design, reliable logistics, and seamless execution.</p>
+          <p>From concept to closing, we compose beautiful moments, coordinate trusted vendors, and ensure your event runs smoothly in style.</p>
+          <a href="#contact" class="btn btn-outline">Start Planning</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section container" id="categories">
+      <div class="section-header reveal">
+        <p class="eyebrow">Event Categories</p>
+        <h2>Choose a category that fits your vision</h2>
+      </div>
+      <div class="categories-grid" id="categoryCards">
+        <button class="category-card" data-category="Wedding">💍<span>Wedding</span><small>Elegant ceremonies and receptions.</small></button>
+        <button class="category-card" data-category="Corporate">🏢<span>Corporate</span><small>Professional conferences and galas.</small></button>
+        <button class="category-card" data-category="Birthday">🎂<span>Birthday</span><small>Personalized birthday celebrations.</small></button>
+        <button class="category-card" data-category="Conference">🎤<span>Conference</span><small>Inspiring presentations and networking.</small></button>
+        <button class="category-card" data-category="Workshop">🛠️<span>Workshop</span><small>Hands-on learning and training.</small></button>
+        <button class="category-card" data-category="Networking">🤝<span>Networking</span><small>Connections in curated settings.</small></button>
+        <button class="category-card" data-category="Concert">🎵<span>Concert</span><small>Live music and festival production.</small></button>
+        <button class="category-card" data-category="Sports">🏆<span>Sports</span><small>Athletic events and award nights.</small></button>
+      </div>
+    </section>
+
+    <section class="services-section">
+      <div class="container">
+        <div class="section-header white reveal">
+          <p class="eyebrow">Our Services</p>
+          <h2>Full-service event solutions for every occasion</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">💒<h3>Wedding Planning</h3><p>From venue selection to floral design, we handle wedding details with grace.</p></div>
+          <div class="service-card reveal">📋<h3>Event Management</h3><p>Complete coordination ensures smooth production across every event phase.</p></div>
+          <div class="service-card reveal">🍽️<h3>Catering Service</h3><p>Curated menus and flawless service for every guest taste.</p></div>
+          <div class="service-card reveal">🌸<h3>Decoration</h3><p>Stylish décor transforms spaces into unforgettable settings.</p></div>
+          <div class="service-card reveal">📸<h3>Photography</h3><p>Capture every moment with professional imagery and storytelling.</p></div>
+          <div class="service-card reveal">🔊<h3>Sound & Lighting</h3><p>Immersive audio-visual production for celebrations and showcases.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-events container" id="events">
+      <div class="section-header reveal">
+        <p class="eyebrow">Featured Events</p>
+        <h2>Discover our premium upcoming experiences</h2>
+      </div>
+      <div class="filters reveal" id="eventFilters">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Wedding">Wedding</button>
+        <button class="filter-btn" data-filter="Corporate">Corporate</button>
+        <button class="filter-btn" data-filter="Birthday">Birthday</button>
+        <button class="filter-btn" data-filter="Conference">Conference</button>
+        <button class="filter-btn" data-filter="Workshop">Workshop</button>
+      </div>
+      <div class="events-grid" id="eventsGrid"></div>
+    </section>
+
+    <section class="gallery-section container" id="gallery">
+      <div class="section-header reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2>Moments captured from our latest events</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal"><img src="https://picsum.photos/seed/g1/400/300" alt="Gallery 1"></div>
+        <div class="gallery-item reveal"><img src="https://picsum.photos/seed/g2/400/500" alt="Gallery 2"></div>
+        <div class="gallery-item reveal"><img src="https://picsum.photos/seed/g3/400/300" alt="Gallery 3"></div>
+        <div class="gallery-item reveal"><img src="https://picsum.photos/seed/g4/400/400" alt="Gallery 4"></div>
+        <div class="gallery-item reveal"><img src="https://picsum.photos/seed/g5/400/300" alt="Gallery 5"></div>
+        <div class="gallery-item reveal"><img src="https://picsum.photos/seed/g6/400/400" alt="Gallery 6"></div>
+      </div>
+    </section>
+
+    <section class="testimonials-section container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Testimonials</p>
+        <h2>Client stories that reflect our passion</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="quote">“Eventra turned our wedding into a timeless celebration. Every detail was flawless and guests were amazed.”</p>
+          <div class="testimonial-author">
+            <img src="https://picsum.photos/seed/p1/60/60" alt="Client 1" />
+            <div><strong>Amina Khan</strong><span>Wedding Client</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="quote">“The corporate summit felt polished and professional. Communication and execution were excellent throughout.”</p>
+          <div class="testimonial-author">
+            <img src="https://picsum.photos/seed/p2/60/60" alt="Client 2" />
+            <div><strong>Ali Rehman</strong><span>Corporate Client</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="quote">“Every element of our workshop was arranged with care. The venue, catering, and timing were all on point.”</p>
+          <div class="testimonial-author">
+            <img src="https://picsum.photos/seed/p3/60/60" alt="Client 3" />
+            <div><strong>Sana Iqbal</strong><span>Workshop Client</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Contact Us</p>
+          <h2>Ready to plan your next event?</h2>
+          <p>Reach out to our team for a tailored proposal, venue recommendations, and full-service management.</p>
+          <div class="contact-details">
+            <div><strong>Address</strong><p>123 Event Street, Islamabad, Pakistan</p></div>
+            <div><strong>Phone</strong><p>+92 300 1234567</p></div>
+            <div><strong>Email</strong><p>hello@eventra.com</p></div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <label><span>Name</span><input type="text" name="name" required></label>
+          <label><span>Email</span><input type="email" name="email" required></label>
+          <label><span>Event Type</span><input type="text" name="eventType" required></label>
+          <label><span>Date</span><input type="date" name="date" required></label>
+          <label><span>Message</span><textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn btn-primary">Submit Message</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="admin-section" id="admin">
+      <div class="container admin-grid">
+        <div class="admin-panel reveal">
+          <p class="eyebrow">Admin Panel</p>
+          <h2>Add New Event</h2>
+          <form id="eventForm">
+            <div class="form-row">
+              <label><span>Title</span><input type="text" name="title" required></label>
+              <label><span>Category</span>
+                <select name="category" required>
+                  <option value="Wedding">Wedding</option>
+                  <option value="Corporate">Corporate</option>
+                  <option value="Birthday">Birthday</option>
+                  <option value="Conference">Conference</option>
+                  <option value="Workshop">Workshop</option>
+                  <option value="Networking">Networking</option>
+                  <option value="Concert">Concert</option>
+                  <option value="Sports">Sports</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-row">
+              <label><span>Date</span><input type="date" name="date" required></label>
+              <label><span>Time</span><input type="time" name="time" required></label>
+            </div>
+            <div class="form-row">
+              <label><span>Location</span><input type="text" name="location" required></label>
+              <label><span>Capacity</span><input type="number" name="capacity" min="1" required></label>
+            </div>
+            <label><span>Description</span><textarea name="description" rows="4" required></textarea></label>
+            <label><span>Status</span>
+              <select name="status" required>
+                <option value="Upcoming">Upcoming</option>
+                <option value="Ongoing">Ongoing</option>
+                <option value="Completed">Completed</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+            </label>
+            <input type="hidden" name="id" value="">
+            <button type="submit" class="btn btn-primary">Save Event</button>
+          </form>
+        </div>
+
+        <div class="admin-table reveal">
+          <p class="eyebrow">Event List</p>
+          <h2>Manage your events</h2>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Date</th>
+                  <th>Location</th>
+                  <th>Capacity</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="eventTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo footer-logo">Eventra.</a>
+        <p>Creating premium events with effortless luxury and precision.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+      </div>
+      <div>
+        <h3>Categories</h3>
+        <a href="#categories">Wedding</a>
+        <a href="#categories">Corporate</a>
+        <a href="#categories">Conference</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>123 Event Street</p>
+        <p>+92 300 1234567</p>
+        <p>hello@eventra.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Eventra. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="toastContainer" class="toast-container"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
